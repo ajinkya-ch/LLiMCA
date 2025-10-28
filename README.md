@@ -1,4 +1,4 @@
-# LLiMCA: LLMs as Coding Assitants
+# LLiMCA: LLMs as Coding Assistants
 # Contents:
 1. `data/`: folder containing data. It is automade if not exists when you run dataprocs.
 2. `dataprocs.py`: everything related to dataset fetching/pre-processing.
